@@ -1,0 +1,26 @@
+.layer {
+    background: #e6f1f7;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border: 1px solid #000;
+}
+#productList {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.name {
+    font-size: 25px;
+    font-weight: 600;
+    color: #ff0800;
+    margin-bottom: 12px;
+}
+
+.brandPrice,
+.storageRamBattery{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
